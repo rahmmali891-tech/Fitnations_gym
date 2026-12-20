@@ -1,0 +1,3 @@
+
+[functions.store-check]
+verify_jwt = false
